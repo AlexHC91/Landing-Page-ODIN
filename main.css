@@ -81,8 +81,6 @@ body {
   font-size: 18px;
 }
 /*section 2*/
-.s2 {
-}
 .SRI {
   text-align: center;
   text-size-adjust: 36px;
@@ -133,7 +131,44 @@ body {
   font-weight: 700;
 }
 /*section 4*/
-
+.container-s4 {
+  display: flex;
+  flex: 1;
+  background-color: #f9faf8;
+  padding: 120px;
+  justify-content: center;
+}
+.cta {
+  display: flex;
+  flex: 1;
+  background-color: #3882f6;
+  border-radius: 10px;
+  color: #f9faf8;
+  padding: 80px;
+  margin: 60px;
+  max-width: 1180px;
+}
+.ctap {
+  font-size: 28px;
+}
+.cta-text {
+  display: flex;
+  flex-direction: column;
+}
+.subtn {
+  background-color: #3882f6;
+  color: #f9faf8;
+  border: 3px solid #f9faf8;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: auto;
+  padding: 15px;
+}
+.sup {
+  display: flex;
+  text-align: left;
+}
 /*footer*/
 
 footer {
